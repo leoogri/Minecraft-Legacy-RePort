@@ -1,10 +1,10 @@
+<p align="center">
+  <img src="banner_logo.png" width="100%" alt="Minecraft-Legacy-RePort">
+</p>
+/p>
 <h1 align="center">Minecraft-Legacy-RePort</h1>
 
-<p align="center">
-  <a href="https://discord.gg/uAjXx9x23">
-    <img src="https://shields.io" alt="Join our Discord">
-  </a>
-</p>
+<h3 align="center">💬 <a href="https://discord.gg/uAjXx9x23">Join our Official Discord Server (LosSantos-RePort & RePort Hub)</a></h3>
 
 > **Legal Notice:** Non-profit fan project. No copyrighted games, ISOs, or official assets are hosted or distributed here. Every user must provide their own legitimate copy from their original physical disc or digital purchase.
 
