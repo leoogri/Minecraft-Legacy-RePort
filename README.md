@@ -1,7 +1,7 @@
 <h1 align="center">Minecraft-Legacy-RePort</h1>
 
 <p align="center">
-  <a href="https://discord.gg">
+  <a href="https://discord.gg/uAjXx9x23">
     <img src="https://shields.io" alt="Join our Discord">
   </a>
 </p>
@@ -38,3 +38,13 @@
 
 * **Project Lead & Visual Design (`leoogri`):** Leading project direction, custom UI/logo design, and real hardware testing (**Huawei P30 Lite** & **Real PS3**).
 * **Developers Wanted (With PC):** Looking for **C++ / C#**, **OpenGL ES / Vulkan**, and **PS3 DNS networking** developers with a PC to collaborate on source code and `.apk` / `.exe` builds. Join our [Discord Server](https://discord.gg) to team up!
+
+---
+
+### Open-Source References & Credits
+
+This project is inspired by and aims to build upon open-source community research and libraries for *Minecraft: Legacy Console Edition* (respecting all original licenses):
+
+* **[DexrnZacAttack/libLCE](https://github.com)** — Open-source C++ library for reading and writing Legacy Console Edition file formats (`.ARC`, `.PCK`, worlds, and saves).
+* **[portable-lce/portable-lce](https://github.com)** — Community C++ effort bringing Legacy Console Edition mechanics to modern platforms and Android.
+* **[LCERD (Legacy Console Edition Research & Development)](https://github.com)** — Community documentation and tools for console file structures and netplay.
