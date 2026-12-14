@@ -1,7 +1,7 @@
 <p align="center">
   <img src="banner_logo.png" width="100%" alt="Minecraft-Legacy-RePort">
 </p>
-/p>
+
 <h1 align="center">Minecraft-Legacy-RePort</h1>
 
 <h3 align="center">💬 <a href="https://discord.gg/uAjXx9x23">Join our Official Discord Server (LosSantos-RePort & RePort Hub)</a></h3>
