@@ -48,5 +48,5 @@ This project is inspired by and aims to build upon open-source community researc
 * **[DexrnZacAttack/libLCE](https://github.com/DexrnZacAttack)** — Open-source C++ library for reading and writing Legacy Console Edition file formats (`.ARC`, `.PCK`, worlds, and saves).
 * **[portable-lce/portable-lce](https://github.com/portable-lce/portable-lce)** — Community C++ effort bringing Legacy Console Edition mechanics to modern platforms and Android.
 * **[LCERD (Legacy Console Edition Research & Development)](https://github.com/LCERD)** — Community documentation and tools for console file structures and netplay.
-- **[ArmyOfTwo-40thDay-RePort](https://github.com)** — Unofficial 2-player co-op online & fan launcher for *Army of Two: The 40th Day* (Real PS3 DNS, Android Mali/Snapdragon & iOS — No PC).
+- **[ArmyOfTwo-40thDay-RePort](https://github.com/leoogri/ArmyOfTwo-40thDay-RePort)** — Unofficial 2-player co-op online & fan launcher for *Army of Two: The 40th Day* (Real PS3 DNS, Android Mali/Snapdragon & iOS — No PC).
 - 
